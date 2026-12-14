@@ -2,8 +2,7 @@
 lesson2.HMath _clsmatch = new lesson2.HMath();
 
 Console.WriteLine("Вводим количество элементов");
-var count=int.Parse(Console.ReadLine());
-var array=new int[count];
+var array=new int[int.Parse(Console.ReadLine())];
 
 for (var i = 0; i < array.Length; i++)
 {
